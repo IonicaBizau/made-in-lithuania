@@ -12,7 +12,7 @@
     "projects"
   ],
   "license": "MIT",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "main": "lib/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -122,6 +122,12 @@
               "[@bytasv](https://github.com/bytasv)/[**scriptless-slides**](https://github.com/bytasv/scriptless-slides)",
               "Scriptless slideshow, no Javascript, only HTML and CSS",
               ""
+            ],
+            [
+              "10",
+              "[@quietgridlabs](https://github.com/quietgridlabs)/[**viaduct**](https://github.com/quietgridlabs/viaduct)",
+              "Local C4 architecture editor with Magic flows, docs & API contracts (TypeScript, open-core Community edition)",
+              "[:arrow_upper_right:](https://c4.quietgridlabs.com)"
             ],
             [
               "9",
@@ -1325,6 +1331,12 @@
               "[@ar1ja](https://github.com/ar1ja)/[**yeller**](https://git.ari.lt/ari/yeller)",
               "An IMAP-based bot that alerts you when your DMARC RUA or TLS-RPT reports show failures or misconfigurations.",
               ""
+            ],
+            [
+              "1",
+              "[@quietgridlabs](https://github.com/quietgridlabs)/[**viaduct-mcp**](https://github.com/quietgridlabs/viaduct-mcp)",
+              "Architecture context MCP server for AI coding agents",
+              "[:arrow_upper_right:](https://c4.quietgridlabs.com)"
             ],
             [
               "2",

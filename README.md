@@ -40,6 +40,7 @@
 | 15 | [@nikaspran](https://github.com/nikaspran)/[**example-ui-router-te…**](https://github.com/nikaspran/example-ui-router-testing) | Example repository for how to unit test UI router configuration | [:arrow_upper_right:](http://nikas.praninskas.com/test-ui-router) |
 | 13 | [@denis-sokolov](https://github.com/denis-sokolov)/[**chrome-supergenpass**](https://github.com/denis-sokolov/chrome-supergenpass) | Comfortable use of SuperGenPass from Google Chrome. | [:arrow_upper_right:](https://chrome.google.com/extensions/detail/bmmmhbgdbpnbfefmacdlbpfgegcibkjo/) |
 | 12 | [@bytasv](https://github.com/bytasv)/[**scriptless-slides**](https://github.com/bytasv/scriptless-slides) | Scriptless slideshow, no Javascript, only HTML and CSS |  |
+| 10 | [@quietgridlabs](https://github.com/quietgridlabs)/[**viaduct**](https://github.com/quietgridlabs/viaduct) | Local C4 architecture editor with Magic flows, docs & API contracts (TypeScript, open-core Community edition) | [:arrow_upper_right:](https://c4.quietgridlabs.com) |
 | 9 | [@Tomas-Sereikis](https://github.com/Tomas-Sereikis)/[**Angular-Storage**](https://github.com/Tomas-Sereikis/Angular-Storage) | Angular storage module for handling localStorage and sessionStorage. |  |
 | 8 | [@emilis](https://github.com/emilis)/[**worldradioplayer**](https://github.com/emilis/worldradioplayer) | World Radio Player – Internet radio player for Firefox OS |  |
 | 8 | [@jakutis](https://github.com/jakutis)/[**rserve-client**](https://github.com/jakutis/rserve-client) | A stateful client for Rserve, the TCP/IP server for R framework. | [:arrow_upper_right:](https://www.npmjs.org/package/rserve-client) |
@@ -268,6 +269,7 @@
 | 2 | [@Ignas](https://github.com/Ignas)/[**Dodopult**](https://github.com/Ignas/Dodopult) | Vilnius GGJ Dodopult game |  |
 | 2 | [@flakas](https://github.com/flakas)/[**Multiprocess-e**](https://github.com/flakas/Multiprocess-e) | High precision e calculator using multiprocessing |  |
 | 1 | [@ar1ja](https://github.com/ar1ja)/[**yeller**](https://git.ari.lt/ari/yeller) | An IMAP-based bot that alerts you when your DMARC RUA or TLS-RPT reports show failures or misconfigurations. |  |
+| 1 | [@quietgridlabs](https://github.com/quietgridlabs)/[**viaduct-mcp**](https://github.com/quietgridlabs/viaduct-mcp) | Architecture context MCP server for AI coding agents | [:arrow_upper_right:](https://c4.quietgridlabs.com) |
 | 2 | [@Ignas](https://github.com/Ignas)/[**Blank-Pyramid-Sandbo…**](https://github.com/Ignas/Blank-Pyramid-Sandbox) | My kind of sandbox for a pyramid application |  |
 | 2 | [@mgedmin](https://github.com/mgedmin)/[**memgraphinator**](https://github.com/mgedmin/memgraphinator) | Graph the memory usage of a single process |  |
 | 2 | [@ReekenX](https://github.com/ReekenX)/[**poor-man-medal-of-ho…**](https://github.com/ReekenX/poor-man-medal-of-honor-game) | My game written for Pyweek #21. It's Poor man's Medal of Honor game. Trust me - very poor. |  |
