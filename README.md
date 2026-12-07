@@ -8,6 +8,16 @@
 
 > A list of neat projects made in Lithuania
 
+## :cloud: Installation
+
+```sh
+# Using npm
+npm install --save made-in-lithuania
+
+# Using yarn
+yarn add made-in-lithuania
+```
+
 ## Contents
 
 
